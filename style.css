@@ -1,0 +1,447 @@
+/* COLOR SCHEME */
+:root {
+    --text: #be9dd2;
+    --background: #faf7fd;
+    --primary: #8361b3;
+    --secondary: #dcf4dc;
+    --accent: #9fc6a3;
+    --light-purple: #f5eff9;
+}
+
+
+/* GENERAL PAGE STYLING */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--background);
+    color: #382f3b;
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    margin: 0;
+}
+
+
+/* GEORGIA FONT ALL HEADINGS */
+h1, h2, h3 {
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+
+#wrapper {
+    width: 94%;
+    max-width: 1200px;
+    margin: 20px auto;
+}
+
+
+/* HEADER */
+header {
+    background-color: #ffffff;
+    padding: 20px;
+    border: 1px solid #dad4dd;
+    box-shadow: 0 2px 6px #dddddd;
+}
+
+.branding {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    border: 2px solid var(--primary);
+    padding: 14px;
+    margin-right: 15px;
+    font-size: 1.4em;
+    font-weight: bold;
+    color: var(--primary);
+    background-color: #ffffff;
+}
+
+.brand-text h1 {
+    font-size: 1.5em;
+    margin: 0;
+    letter-spacing: 0.04em;
+    color: var(--primary);
+}
+
+.brand-text p {
+    font-size: 0.9em;
+    margin: 5px 0;
+}
+
+.social-links {
+    margin-top: 15px;
+}
+
+.social-links a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+.social-links a:hover {
+    text-decoration: underline;
+}
+
+
+/* NAVIGATION */
+nav {
+    background-color: var(--light-purple);
+    border: 1px solid var(--accent);
+    margin: 12px 0;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: column;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    border-bottom: 1px solid var(--accent);
+}
+
+nav a:link,
+nav a:visited {
+    display: block;
+    text-align: center;
+    padding: 14px 12px;
+    color: #382f3b;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav a:hover,
+nav a.active:link,
+nav a.active:visited {
+    background-color: var(--primary);
+    color: #ffffff;
+}
+
+
+/* MAIN CONTENT */
+main {
+    background-color: var(--background);
+    border: 1px solid #dad4dd;
+    padding: 20px;
+    box-shadow: 0 2px 6px #dddddd;
+}
+
+/* MAIN HEADINGS */
+.welcome-text h2,
+.numbers h2,
+.explore h2,
+.more h2 {
+    color: var(--primary);
+}
+
+
+/* WELCOME SECTION */
+.welcome {
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-photo {
+    background-color: var(--accent);
+    background-image: url("images/ASU.jpg");
+    background-position: center 58%;
+    background-size: cover;
+    min-height: 250px;
+    border: 1px solid #cccccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-photo span,
+.card-photo span {
+    background-color: #ffffff;
+    padding: 10px 15px;
+    font-size: 0.85em;
+    font-weight: bold;
+    text-align: center;
+    color: var(--primary);
+    border: 1px solid var(--text);
+}
+
+.welcome-text {
+    padding: 20px 0;
+}
+
+.welcome-text h2 {
+    font-size: 1.8em;
+    margin-top: 0;
+}
+
+.welcome-text p {
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+
+/* BUTTON STYLING */
+.button:link,
+.button:visited {
+    display: inline-block;
+    background-color: var(--primary);
+    color: #ffffff;
+    padding: 12px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+    border: 1px solid var(--primary);
+    box-shadow: 0 2px 4px #dddddd;
+}
+
+.button:hover {
+    background-color: #614d72;
+    color: #ffffff;
+}
+
+
+/* CHAPTER BY THE NUMBERS */
+.numbers {
+    margin-top: 30px;
+}
+
+.numbers h2,
+.explore h2 {
+    font-size: 1.3em;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--accent);
+}
+
+.stat-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.stat {
+    background-color: var(--light-purple);
+    border: 1px solid var(--accent);
+    padding: 25px 10px;
+    margin: 8px 0;
+    text-align: center;
+    box-shadow: 0 2px 5px #dddddd;
+}
+
+.stat strong {
+    display: block;
+    font-size: 2em;
+    color: var(--primary);
+}
+
+.stat p {
+    font-size: 0.9em;
+    margin-bottom: 0;
+}
+
+
+/* EXPLORE OUR CHAPTER */
+.explore {
+    margin-top: 35px;
+}
+
+.card-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.chapter-card {
+    background-color: #ffffff;
+    border: 1px solid #dad4dd;
+    padding: 12px;
+    margin-bottom: 15px;
+    text-align: center;
+    box-shadow: 0 2px 5px #dddddd;
+}
+
+.card-photo {
+    background-color: var(--accent);
+    background-position: center;
+    background-size: cover;
+    min-height: 170px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sisterhood-photo {
+    background-image: url("images/sisterhood.jpg");
+}
+
+.philanthropy-photo {
+    background-image: url("images/philo.jpg");
+}
+
+.recruitment-photo {
+    background-image: url("images/recruitment.jpg");
+}
+
+.chapter-card h3 {
+    font-size: 1.15em;
+    margin-bottom: 10px;
+    color: var(--primary);
+}
+
+.chapter-card p {
+    font-size: 0.9em;
+    line-height: 1.5;
+    padding: 0 8px;
+}
+
+.chapter-card .button {
+    margin: 10px 0;
+}
+
+
+/* MORE THAN SISTERHOOD */
+.more {
+    background-color: var(--secondary);
+    border-left: 5px solid var(--primary);
+    padding: 20px;
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.more h2 {
+    font-size: 1.2em;
+    margin: 0 0 10px 0;
+}
+
+.more p {
+    line-height: 1.6;
+    margin: 0 0 15px 0;
+}
+
+
+/* FOOTER */
+footer {
+    background-color: var(--light-purple);
+    border: 1px solid var(--accent);
+    text-align: center;
+    padding: 20px;
+    margin-top: 15px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+footer a {
+    color: var(--primary);
+}
+
+footer small {
+    display: block;
+    margin-top: 12px;
+}
+
+
+/* TABLET SIZE*/
+@media (min-width: 600px) {
+
+    header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .social-links {
+        margin-top: 0;
+    }
+
+    nav ul {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+
+    nav li {
+        border-bottom: none;
+    }
+
+    .welcome {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .hero-photo {
+        width: 58%;
+        min-height: 280px;
+    }
+
+    .welcome-text {
+        width: 42%;
+        padding: 0 0 0 25px;
+    }
+
+    .stat-container {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .stat {
+        flex: 1 1 40%;
+        margin: 8px;
+    }
+
+    .card-container {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .chapter-card {
+        flex: 1 1 40%;
+        margin: 8px;
+    }
+
+    .more {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .more p {
+        margin-bottom: 0;
+    }
+
+    .more .button {
+        margin-left: 20px;
+    }
+
+}
+
+
+/* DESKTOP SIZE*/
+@media (min-width: 1024px) {
+
+    #wrapper {
+        width: 90%;
+    }
+
+    header {
+        padding: 25px;
+    }
+
+    main {
+        padding: 30px;
+    }
+
+    .hero-photo {
+        min-height: 310px;
+    }
+
+    .stat {
+        flex: 1 1 0;
+    }
+
+    .chapter-card {
+        flex: 1 1 0;
+    }
+
+}
